@@ -2,6 +2,7 @@ Welcome to the AI_MinMax_GraphTheory wiki! This project was created to showcase 
 
 
 [[https://github.com/username/repository/blob/master/AI_MinMax_GraphTheory/pics/Capture.PNG]]
+![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/p1.png)
 
 ![]( AI_MinMax_GraphTheory/pics/p1.png )
 
