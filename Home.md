@@ -3,10 +3,10 @@ Welcome to the AI_MinMax_GraphTheory wiki! This project was created to showcase 
 
 ![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/AI_MinMax_GraphTheory/pics/Capture.PNG)
 ![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/p1.png)
-![](AI_MinMax_GraphTheory/pics/Screenshot(5).png)
+![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot(5).png)
 
-![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot (6).png )
+![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot(6).png )
 
-![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot (8).png )
+![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot(8).png )
 
-![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot (10).png )
+![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/Screenshot(10).png )
