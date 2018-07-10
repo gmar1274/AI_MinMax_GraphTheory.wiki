@@ -1,4 +1,4 @@
-Welcome to the AI_MinMax_GraphTheory wiki! This project was created to showcase the implementation of the min-max search algorithm for my graduate level Graph Theory class. Written in java, this program supports human vs. human and human vs, AI. There are features to enable/disable the time it takes for the search algorithm to run and supports alpha-beta pruning. 
+Welcome to the AI_MinMax_GraphTheory wiki! This project was created to showcase the implementation of the min-max search algorithm for my graduate level Graph Theory math class. Written in java, this program supports human vs. human and human vs, AI. There are features to enable/disable the time it takes for the search algorithm to run and supports alpha-beta pruning. 
 
 
 ![](https://github.com/gmar1274/AI_MinMax_GraphTheory/blob/master/pics/pic4.png)
